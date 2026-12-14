@@ -1,0 +1,6 @@
+{
+  "name": "Svara Studio",
+  "description": "Multilingual text-to-voice studio for natural speech synthesis, voice direction, and dual-speaker dialogue in Bengali, English, and global languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
